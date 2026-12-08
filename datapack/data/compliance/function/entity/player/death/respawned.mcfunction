@@ -1,0 +1,1 @@
+function #compliance:entity/player/on_respawn

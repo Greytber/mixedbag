@@ -1,7 +1,9 @@
+
 scoreboard objectives add compliance.dummy dummy
 scoreboard objectives add compliance.dummy2 dummy
 scoreboard objectives add compliance.temp dummy
 scoreboard objectives add compliance.entity dummy
+scoreboard objectives add compliance.death deathCount
 scoreboard objectives add compliance.air air
 scoreboard objectives add compliance.health health
 scoreboard objectives add compliance.health_absorption dummy

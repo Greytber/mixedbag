@@ -18,14 +18,8 @@
         "color": "#0096be"
       }
     ],
-    "pack_format": 121,
-    "min_format": [
-      121,
-      1
-    ],
-    "max_format": [
-      121,
-      1
-    ]
+    "pack_format": 121.0,
+    "min_format": 121.0,
+    "max_format": 121.0
   }
 }

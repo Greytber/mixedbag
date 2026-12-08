@@ -1,0 +1,22 @@
+{
+  "criteria": {
+    "respawned": {
+      "trigger": "minecraft:tick",
+      "conditions": {
+        "player": {
+          "type": "minecraft:inverted",
+          "term": {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:nbt": "{Health:0f}"
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "compliance:entity/player/death/respawned"
+  }
+}

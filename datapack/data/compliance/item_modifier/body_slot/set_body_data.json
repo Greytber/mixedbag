@@ -1,0 +1,21 @@
+{
+    "type": "sequence",
+    "functions": [
+        {
+            "type": "minecraft:set_enchantments",
+            "enchantments": {
+                "compliance:technical": 1,
+                "minecraft:binding_curse": 1,
+                "minecraft:vanishing_curse": 1
+            }
+        },
+        {
+            "type": "set_custom_data",
+            "tag": {
+                "smithed.tech_slots": {
+                    "set": true
+                }
+            }
+        }
+    ]
+}

@@ -81,7 +81,6 @@
         },
         "smithed": {
           "ignore": {
-            "functionality": 1,
             "crafting": 1
           }
         },

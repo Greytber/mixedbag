@@ -10,19 +10,10 @@
       }
     }
   },
-  "on_pass": {
-    "type": "minecraft:set_components",
-    "components": {
-      "item_name": {
-        "translate": "item.mixedbag.netherite_sickle"
-      },
-      "minecraft:consumable": {
-        "consume_seconds": 2147483647,
-        "animation": "block",
-        "has_consume_particles": false
-      },
-      "item_model": "mixedbag:netherite_sickle",
-      "custom_data": {
+  "on_pass": [
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
         "mixedbag": {
           "id": "netherite_sickle",
           "weapon_type": "sickle",
@@ -38,37 +29,54 @@
         },
         "smithed": {
           "ignore": {
-            "crafting": 1
-          }
-        }
-      },
-      "minecraft:use_effects": {
-        "can_sprint": true
-      },
-      "minecraft:damage_type": "mixedbag:sickle",
-      "minecraft:minimum_attack_charge": 1,
-      "minecraft:attribute_modifiers": [
-        {
-          "type": "minecraft:attack_damage",
-          "id": "minecraft:base_attack_damage",
-          "amount": 5,
-          "operation": "add_value",
-          "slot": "mainhand",
-          "display": {
-            "type": "default"
+            "crafting": true
           }
         },
-        {
-          "type": "minecraft:attack_speed",
-          "id": "minecraft:base_attack_speed",
-          "amount": -2.2,
-          "operation": "add_value",
-          "slot": "mainhand",
-          "display": {
-            "type": "default"
-          }
+        "$jade:stack": {
+          "id": "mixedbag_item:netherite_sickle"
         }
-      ]
+      }
+    },
+    {
+      "type": "minecraft:set_components",
+      "components": {
+        "item_name": {
+          "translate": "item.mixedbag.netherite_sickle"
+        },
+        "minecraft:consumable": {
+          "consume_seconds": 2147483647,
+          "animation": "block",
+          "has_consume_particles": false
+        },
+        "item_model": "mixedbag:netherite_sickle",
+        "minecraft:use_effects": {
+          "can_sprint": true
+        },
+        "minecraft:damage_type": "mixedbag:sickle",
+        "minecraft:minimum_attack_charge": 1,
+        "minecraft:attribute_modifiers": [
+          {
+            "type": "minecraft:attack_damage",
+            "id": "minecraft:base_attack_damage",
+            "amount": 5,
+            "operation": "add_value",
+            "slot": "mainhand",
+            "display": {
+              "type": "default"
+            }
+          },
+          {
+            "type": "minecraft:attack_speed",
+            "id": "minecraft:base_attack_speed",
+            "amount": -2.2,
+            "operation": "add_value",
+            "slot": "mainhand",
+            "display": {
+              "type": "default"
+            }
+          }
+        ]
+      }
     }
-  }
+  ]
 }

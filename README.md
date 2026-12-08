@@ -1,8 +1,14 @@
 <p align="center">
-  <img src="https://github.com/Greytber/mixedbag/blob/40791cd1492da5e2c2422a089827f13c49f6c760/other/logo.png" width="680" title="MIXEDBAG">
+  <img src="https://github.com/Greytber/mixedbag/blob/main/other/logo.png?raw=true" width="680" title="MIXEDBAG">
 </p>
 <br>
-
+<a href="https://modrinth.com/mod/unjank">
+  <img
+    src="https://github.com/Smithed-MC/unjank/blob/main/assets/badge.png?raw=true"
+    style="image-rendering: pixelated; height: 22px"
+  />
+</a>
+<br>
 Mixed Bag is a lightweight datapack focusing on small features like food and utility items.
 Features a few food items filling out their niches, a riding tool and a whole new tiered weapon!
 

@@ -1,0 +1,15 @@
+{
+  "icon": {
+    "id": "minecraft:poisonous_potato",
+    "components": {
+      "minecraft:item_model": "mixedbag:icon/mixedbag"
+    }
+  },
+  "title": "Mixedbag",
+  "items": [
+    "mixedbag:sickles",
+    "mixedbag:prospicks",
+    "mixedbag:other",
+    "mixedbag:food"
+  ]
+}

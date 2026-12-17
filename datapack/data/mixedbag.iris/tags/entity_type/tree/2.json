@@ -1,18 +1,6 @@
 {
     "values": [
         {
-            "id": "#mixedbag.iris:shape_groups/drowned",
-            "required": false
-        },
-        {
-            "id": "#mixedbag.iris:shape_groups/egg",
-            "required": false
-        },
-        {
-            "id": "minecraft:elder_guardian",
-            "required": false
-        },
-        {
             "id": "minecraft:end_crystal",
             "required": false
         },
@@ -37,7 +25,7 @@
             "required": false
         },
         {
-            "id": "minecraft:ghast",
+            "id": "#mixedbag.iris:shape_groups/ghast",
             "required": false
         },
         {
@@ -46,6 +34,26 @@
         },
         {
             "id": "#mixedbag.iris:shape_groups/glow_squid",
+            "required": false
+        },
+        {
+            "id": "#mixedbag.iris:shape_groups/goat",
+            "required": false
+        },
+        {
+            "id": "minecraft:guardian",
+            "required": false
+        },
+        {
+            "id": "#mixedbag.iris:shape_groups/hoglin",
+            "required": false
+        },
+        {
+            "id": "#mixedbag.iris:shape_groups/horse",
+            "required": false
+        },
+        {
+            "id": "minecraft:iron_golem",
             "required": false
         }
     ]

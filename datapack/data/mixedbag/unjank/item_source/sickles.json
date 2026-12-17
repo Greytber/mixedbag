@@ -1,0 +1,33 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:loot",
+      "loot": "mixedbag:items/wooden_sickle"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "mixedbag:items/stone_sickle"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "mixedbag:items/copper_sickle"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "mixedbag:items/iron_sickle"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "mixedbag:items/golden_sickle"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "mixedbag:items/diamond_sickle"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "mixedbag:items/netherite_sickle"
+    }
+  ]
+}

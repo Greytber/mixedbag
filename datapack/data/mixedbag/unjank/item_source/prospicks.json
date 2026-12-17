@@ -1,0 +1,17 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:loot",
+      "loot": "mixedbag:items/iron_prospecting_pickaxe"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "mixedbag:items/diamond_prospecting_pickaxe"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "mixedbag:items/netherite_prospecting_pickaxe"
+    }
+  ]
+}

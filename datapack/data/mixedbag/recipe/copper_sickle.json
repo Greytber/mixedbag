@@ -58,7 +58,13 @@
             "crafting": 1
           }
         },
-        "SE_data":{}
+        "SE_data": {
+          "Oxidation": 0,
+          "oxidisable": {
+            "item_names": ["item.mixedbag.copper_sickle","item.mixedbag.exposed_copper_sickle","item.mixedbag.weathered_copper_sickle","item.mixedbag.oxidised_copper_sickle"], 
+            "item_models": ["mixedbag:copper_sickle","mixedbag:exposed_copper_sickle","mixedbag:weathered_copper_sickle","mixedbag:oxidised_copper_sickle"]
+          }
+        }
       },
       "minecraft:use_effects": {
         "can_sprint": true

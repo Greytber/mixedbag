@@ -123,7 +123,9 @@
       "!minecraft:food": {},
       "minecraft:max_damage": 256,
       "minecraft:max_stack_size": 1,
-      "!minecraft:enchantable": {}
+      "minecraft:tooltip_display": {
+        "split_lines": false
+      }
     },
     "count": 1
   }

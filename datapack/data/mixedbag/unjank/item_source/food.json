@@ -1,0 +1,33 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:loot",
+      "loot": "mixedbag:items/roasted_sweet_berries"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "mixedbag:items/roasted_glow_berries"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "mixedbag:items/chocolate_bar"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "mixedbag:items/chocolate_bar_emerald"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "mixedbag:items/fortune_cookie"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "mixedbag:items/misfortune_cookie"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "mixedbag:items/tough_flesh"
+    }
+  ]
+}

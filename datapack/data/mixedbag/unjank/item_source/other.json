@@ -1,0 +1,21 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:loot",
+      "loot": "mixedbag:items/riding_crop"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "mixedbag:items/mortar"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "mixedbag:items/pet_carrier"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "mixedbag:items/mending_resin"
+    }
+  ]
+}

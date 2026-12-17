@@ -112,7 +112,10 @@
               },
               "!minecraft:food": {},
               "minecraft:max_damage": 1561,
-              "minecraft:max_stack_size": 1
+              "minecraft:max_stack_size": 1,
+              "minecraft:tooltip_display": {
+                "split_lines": false
+              }
             },
             "condition": {
               "type": "minecraft:all_of",

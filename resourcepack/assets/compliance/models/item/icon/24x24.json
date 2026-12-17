@@ -1,0 +1,9 @@
+{
+	"parent": "builtin/generated",
+	"gui_light": "front",
+	"display": {
+		"gui": {
+			"scale": [1.5, 1.5, 1.5]
+		}
+	}
+}

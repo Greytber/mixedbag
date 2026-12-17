@@ -1,0 +1,6 @@
+{
+    "parent": "compliance:item/icon/24x24",
+    "textures": {
+        "layer0": "mixedbag:item/icon/mixedbag"
+    }
+}

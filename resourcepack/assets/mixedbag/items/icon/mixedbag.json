@@ -1,0 +1,7 @@
+{
+	"model": {
+		"type": "minecraft:model",
+		"model": "mixedbag:item/icon/mixedbag"
+	},
+	"oversized_in_gui": true
+}
